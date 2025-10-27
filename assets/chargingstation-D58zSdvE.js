@@ -1,0 +1,1 @@
+import{H as e,n}from"./index-DUhXR-7f.js";function r(t){return e("/stationList",t)}function s(t){return e("/station/edit",t)}function u(t){return e("/station/delete",{id:t})}function a(){return n("/revenueChart")}function o(t){return e("/revenueList",t)}function c(){return e("/currentList")}export{c as a,a as c,u as d,s as e,o as g,r as l};

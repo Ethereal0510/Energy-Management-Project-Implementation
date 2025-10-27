@@ -1,0 +1,1 @@
+import{_ as o}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{b as n,o as t}from"./index-DUhXR-7f.js";const e={},c={class:"notFound"};function r(s,_){return t(),n("div",c," notFound ")}const f=o(e,[["render",r]]);export{f as default};
